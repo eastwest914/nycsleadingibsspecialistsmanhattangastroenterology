@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBS Specialists NYC | Manhattan Gastroenterology | Expert GI Care</title>
+    <meta name="description" content="Leading IBS specialists in NYC. Expert gastroenterology care for IBS, colonoscopy, hemorrhoids & digestive disorders. Call 212-389-9915. Midtown Manhattan location.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #2C2C2C;
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: #F8F9FA;
+        }
+
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #FFFFFF 0%, #F8F9FA 100%);
+            padding: 1rem 2rem;
+            box-shadow: 0 4px 20px rgba(0, 102, 153, 0.15);
+            z-index: 1000;
+            animation: slideDown 0.6s ease-out;
+            border-bottom: 2px solid #006699;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            height: 70px;
+            width: auto;
+        }
+
+        .brand-name {
+            color: #006699;
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            max-width: 300px;
+        }
+
+        .header-buttons {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .btn-header {
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-phone {
+            background: linear-gradient(135deg, #006699 0%, #004d73 100%);
+            color: #FFFFFF;
+            box-shadow: 0 4px 15px rgba(0, 102, 153, 0.4);
+        }
+
+        .btn-phone:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(0, 102, 153, 0.6);
+        }
+
+        .btn-website {
+            background: transparent;
+            color: #006699;
+            border: 2px solid #006699;
+        }
+
+        .btn-website:hover {
+            background: #006699;
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #006699 0%, #004d73 50%, #003d5c 100%);
+            padding: 8rem 2rem 6rem;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+            animation: shimmer 8s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: #FFFFFF;
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+
+        .hero-subheading {
+            font-size: 1.5rem;
+            color: #E8F4F8;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-hero {
+            padding: 1.2rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #FFFFFF 0%, #E8F4F8 100%);
+            color: #006699;
+            box-shadow: 0 6px 25px rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 35px rgba(255, 255, 255, 0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #FFFFFF;
+            border: 2px solid #FFFFFF;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            color: #006699;
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: #004d73;
+            text-align: center;
+            margin-bottom: 4rem;
+            font-family: 'Arial', sans-serif;
+            font-weight: 300;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            margin-bottom: 3rem;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #2C2C2C;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text a {
+            color: #006699;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .about-text a:hover {
+            color: #004d73;
+        }
+
+        .about-images {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 102, 153, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .about-image:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 102, 153, 0.3);
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, #FFFFFF 0%, #F8F9FA 100%);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 102, 153, 0.1);
+            transition: all 0.4s ease;
+            border: 1px solid rgba(0, 102, 153, 0.2);
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 45px rgba(0, 102, 153, 0.2);
+            border-color: #006699;
+        }
+
+        .service-card h3 {
+            font-size: 1.6rem;
+            color: #006699;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.7;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .service-card a {
+            color: #006699;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .service-card a:hover {
+            color: #004d73;
+        }
+
+        /* Blog Section */
+        .blog-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin-top: 3rem;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .blog-article {
+            background: #FFFFFF;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 102, 153, 0.1);
+            border-left: 4px solid #006699;
+            transition: all 0.3s ease;
+        }
+
+        .blog-article:hover {
+            box-shadow: 0 12px 35px rgba(0, 102, 153, 0.2);
+            transform: translateX(5px);
+        }
+
+        .blog-article h3 {
+            font-size: 1.8rem;
+            color: #006699;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .blog-article p {
+            font-size: 1rem;
+            color: #2C2C2C;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .blog-article a {
+            color: #006699;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .blog-article a:hover {
+            color: #004d73;
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #FFFFFF;
+            margin-bottom: 1.5rem;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 102, 153, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 6px 25px rgba(0, 102, 153, 0.15);
+        }
+
+        .faq-question {
+            background: linear-gradient(135deg, #006699 0%, #004d73 100%);
+            color: #FFFFFF;
+            padding: 1.5rem 2rem;
+            cursor: pointer;
+            font-size: 1.3rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: linear-gradient(135deg, #004d73 0%, #006699 100%);
+        }
+
+        .faq-question::after {
+            content: '+';
+            font-size: 2rem;
+            color: #E8F4F8;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question.active::after {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            padding: 0 2rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .faq-answer.active {
+            max-height: 500px;
+            padding: 1.5rem 2rem;
+        }
+
+        .faq-answer p {
+            color: #2C2C2C;
+            line-height: 1.7;
+        }
+
+        /* Location Section */
+        .location-content {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 102, 153, 0.2);
+            height: 500px;
+            width: 100%;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2C2C2C 100%);
+            color: #FFFFFF;
+            padding: 4rem 2rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(0, 102, 153, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(0, 102, 153, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-section {
+            text-align: center;
+            padding: 1rem;
+        }
+
+        .footer-section h3 {
+            color: #E8F4F8;
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: #FFFFFF;
+            text-decoration: none;
+            line-height: 2;
+            font-family: 'Arial', sans-serif;
+            display: block;
+            transition: all 0.3s ease;
+            margin: 0.5rem 0;
+        }
+
+        .footer-section a:hover {
+            color: #E8F4F8;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(232, 244, 248, 0.3);
+            color: #E8F4F8;
+            font-family: 'Arial', sans-serif;
+            position: relative;
+            z-index: 1;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subheading {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .brand-name {
+                text-align: center;
+            }
+        }
+
+        /* Scroll Animation */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease-out;
+        }
+
+        .animate-on-scroll.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <img src="https://www.manhattangastroenterology.com/wp-content/themes/gastroenterology/assets/images/Manhattan-Gastroenterology-NewYork-logo.svg" alt="Manhattan Gastroenterology Logo" class="logo">
+                <div class="brand-name">Irritable Bowel Syndrome Specialists</div>
+            </div>
+
+            <div class="header-buttons">
+                <a href="tel:212-389-9915" class="btn-header btn-phone">Call: 212-389-9915</a>
+                <a href="https://www.manhattangastroenterology.com/conditions/irritable-bowel-syndrome/" target="_blank" class="btn-header btn-website">Visit Website</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>NYC's Leading <strong>IBS Specialists</strong> | Manhattan Gastroenterology</h1>
+            <p class="hero-subheading">Expert Treatment for IBS, Colonoscopy & Digestive Disorders | Midtown Manhattan</p>
+            <div class="hero-cta">
+                <a href="tel:212-389-9915" class="btn-hero btn-primary">Schedule Consultation</a>
+                <a href="#services" class="btn-hero btn-secondary">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="animate-on-scroll">
+        <h2 class="section-title">Expert Gastroenterology Care in Manhattan</h2>
+        <p class="section-subtitle">Your Trusted IBS Specialists and Digestive Health Experts</p>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Welcome to <a href="https://www.manhattangastroenterology.com/conditions/irritable-bowel-syndrome/" target="_blank"><strong>Irritable Bowel Syndrome Specialists</strong></a>, Manhattan's premier destination for comprehensive gastroenterology care. As <a href="https://www.google.com/maps?cid=3056477963019019889" target="_blank"><strong>leading gastroenterologists in NYC</strong></a>, we specialize in treating IBS, performing colonoscopies, and managing all digestive disorders with expertise and compassion.</p>
+                <p>Our practice focuses on evidence-based treatment for irritable bowel syndrome, hemorrhoids, rectal bleeding, and other gastrointestinal conditions. Whether you're experiencing chronic abdominal pain, digestive discomfort, or need a routine colonoscopy, our experienced team provides personalized care tailored to your unique needs.</p>
+                <p>Located in the heart of Midtown Manhattan at <strong>56 W 45th St Suite 803</strong>, we offer convenient access to world-class gastroenterology services. Our state-of-the-art facility is equipped with the latest diagnostic and treatment technology, ensuring accurate diagnoses and effective treatment plans.</p>
+                <p>We understand that digestive issues can significantly impact your quality of life. That's why we take a comprehensive approach to IBS treatment and gastroenterological care, combining advanced medical expertise with a patient-centered philosophy that puts your comfort and well-being first.</p>
+            </div>
+            <div class="about-images">
+                <img src="https://www.manhattangastroenterology.com/wp-content/uploads/2022/07/Manhattan-Gastroenterologists.jpg.webp" alt="Manhattan Gastroenterology specialists" class="about-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="animate-on-scroll">
+        <h2 class="section-title">Comprehensive Gastroenterology Services</h2>
+        <p class="section-subtitle">Advanced Treatment Solutions for Digestive Health</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>IBS Treatment</h3>
+                <p>As <a href="https://www.google.com/maps?cid=3056477963019019889" target="_blank"><strong>IBS specialists in NYC</strong></a>, we provide comprehensive diagnosis and treatment for irritable bowel syndrome. Our personalized treatment plans address symptoms including abdominal pain, bloating, diarrhea, and constipation. We utilize the latest therapies including dietary modifications, medications, and stress management techniques to help you find relief and improve your quality of life.</p>
+            </div>
+            <div class="service-card">
+                <h3>Colonoscopy Services</h3>
+                <p>Our expert <a href="https://www.manhattangastroenterology.com/conditions/irritable-bowel-syndrome/" target="_blank"><strong>colonoscopy doctors</strong></a> provide thorough, comfortable screening and diagnostic procedures. Colonoscopies are essential for detecting colon cancer, polyps, and other digestive conditions. We use advanced technology and sedation options to ensure your procedure is as comfortable as possible while delivering accurate, life-saving results.</p>
+            </div>
+            <div class="service-card">
+                <h3>Hemorrhoid Treatment</h3>
+                <p>If you're searching for <strong>hemorrhoid treatment in NYC</strong>, our specialists offer comprehensive solutions for both internal and external hemorrhoids. From conservative management to minimally invasive procedures, we provide effective relief from pain, bleeding, and discomfort. Our treatments include rubber band ligation, infrared coagulation, and surgical options when necessary.</p>
+            </div>
+            <div class="service-card">
+                <h3>Rectal Bleeding Treatment</h3>
+                <p>Rectal bleeding can be alarming and requires prompt evaluation. Our experienced gastroenterologists diagnose and treat the underlying causes of rectal bleeding, including hemorrhoids, anal fissures, inflammatory bowel disease, and polyps. We provide thorough examination and personalized treatment to address your symptoms and restore your digestive health.</p>
+            </div>
+            <div class="service-card">
+                <h3>Digestive Disorder Management</h3>
+                <p>As leading <strong>stomach doctors in NYC</strong>, we diagnose and treat a wide range of gastrointestinal conditions including acid reflux, ulcers, Crohn's disease, ulcerative colitis, celiac disease, and gastroparesis. Our comprehensive approach combines diagnostic testing, medication management, and lifestyle modifications to effectively manage your condition.</p>
+            </div>
+            <div class="service-card">
+                <h3>Preventive Gastroenterology</h3>
+                <p>Prevention is the cornerstone of digestive health. We offer comprehensive screening services including colonoscopies for colon cancer prevention, endoscopies for upper GI evaluation, and risk assessment for hereditary digestive conditions. Regular screening saves lives by detecting problems early when they're most treatable.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose" class="animate-on-scroll">
+        <h2 class="section-title">Why Choose Manhattan Gastroenterology</h2>
+        <p class="section-subtitle">Excellence in Digestive Health Care</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Board-Certified Specialists</h3>
+                <p>Our team consists of highly qualified, board-certified gastroenterologists with extensive experience treating IBS and all digestive disorders. We stay current with the latest research and treatment advances through continuous medical education, ensuring you receive the most effective, evidence-based care available in New York City.</p>
+            </div>
+            <div class="service-card">
+                <h3>Advanced Diagnostic Technology</h3>
+                <p>We utilize state-of-the-art equipment including high-definition colonoscopes, advanced imaging systems, and comprehensive diagnostic testing. Our technology enables accurate diagnosis and effective treatment planning while maximizing patient comfort and safety during all procedures.</p>
+            </div>
+            <div class="service-card">
+                <h3>Convenient Midtown Location</h3>
+                <p>Located at <a href="https://www.google.com/maps?cid=3056477963019019889" target="_blank"><strong>56 W 45th St Suite 803</strong></a> in the heart of Manhattan, our office is easily accessible by subway, bus, and car. We're close to Grand Central Terminal and Times Square, making it convenient for patients throughout NYC and surrounding areas.</p>
+            </div>
+            <div class="service-card">
+                <h3>Personalized Treatment Plans</h3>
+                <p>We recognize that every patient is unique. Our gastroenterologists take time to understand your symptoms, medical history, and lifestyle to create customized treatment plans that address your specific needs. We involve you in every decision and adjust treatments based on your response and preferences.</p>
+            </div>
+            <div class="service-card">
+                <h3>Comprehensive Care Approach</h3>
+                <p>From initial consultation through diagnosis, treatment, and follow-up care, we provide seamless, coordinated gastroenterology services. Our team collaborates to ensure you receive comprehensive care that addresses all aspects of your digestive health, with clear communication at every step.</p>
+            </div>
+            <div class="service-card">
+                <h3>Patient-Focused Philosophy</h3>
+                <p>Your comfort, dignity, and satisfaction are our top priorities. We create a welcoming, judgment-free environment where you can discuss sensitive digestive issues openly. Our compassionate staff ensures you feel supported throughout your treatment journey, from your first call to your final follow-up visit.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conditions We Treat Section -->
+    <section id="conditions" class="animate-on-scroll">
+        <h2 class="section-title">Conditions We Treat</h2>
+        <p class="section-subtitle">Expert Care for All Digestive Disorders</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Irritable Bowel Syndrome (IBS)</h3>
+                <p>IBS is a chronic condition affecting the large intestine, causing symptoms like cramping, abdominal pain, bloating, gas, diarrhea, and constipation. Our <a href="https://www.manhattangastroenterology.com/conditions/irritable-bowel-syndrome/" target="_blank"><strong>IBS specialists</strong></a> provide comprehensive evaluation including symptom assessment, dietary analysis, and stress evaluation to identify triggers and develop effective management strategies.</p>
+                <p>Treatment options include dietary modifications such as the low-FODMAP diet, medications to control symptoms, probiotics and supplements, stress management techniques, and behavioral therapy. We work closely with you to find the combination of treatments that provides the best symptom relief and improves your quality of life.</p>
+            </div>
+            <div class="service-card">
+                <h3>Hemorrhoids and Anal Conditions</h3>
+                <p>Hemorrhoids are swollen veins in the lower rectum and anus that cause discomfort, pain, and bleeding. Whether you have internal hemorrhoids causing bleeding or external hemorrhoids causing pain and swelling, our specialists offer effective treatment options. We also treat related conditions including anal fissures, anal abscesses, and perianal irritation.</p>
+                <p>Our <strong>hemorrhoid treatment NYC</strong> services range from conservative measures like dietary changes and topical medications to office-based procedures including rubber band ligation, sclerotherapy, and infrared coagulation. For severe cases, we offer surgical hemorrhoidectomy performed with advanced techniques to minimize discomfort and recovery time.</p>
+            </div>
+            <div class="service-card">
+                <h3>Inflammatory Bowel Disease</h3>
+                <p>IBD includes Crohn's disease and ulcerative colitis, chronic conditions causing inflammation of the digestive tract. Symptoms include persistent diarrhea, abdominal pain, rectal bleeding, weight loss, and fatigue. Our gastroenterologists provide expert diagnosis through colonoscopy and imaging, along with comprehensive management including medications, nutritional support, and coordination with surgeons when necessary.</p>
+                <p>We stay current with the latest biologic therapies and treatment protocols to help you achieve and maintain remission. Our goal is to reduce inflammation, heal the intestinal lining, prevent complications, and help you maintain the best possible quality of life while living with IBD.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Testimonials Section -->
+    <section id="testimonials" class="animate-on-scroll" style="background: linear-gradient(135deg, #F8F9FA 0%, #FFFFFF 100%); padding: 5rem 2rem;">
+        <h2 class="section-title">What Our Patients Say</h2>
+        <p class="section-subtitle">Real Stories from Real Patients</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <p style="font-style: italic; margin-bottom: 1.5rem;">"I've been struggling with IBS for years, and Dr. at Manhattan Gastroenterology finally gave me answers and a treatment plan that works. The team was compassionate and thorough. My symptoms have improved dramatically, and I finally feel like myself again!"</p>
+                <p style="font-weight: 600; color: #006699;">- Jennifer M., Manhattan</p>
+            </div>
+            <div class="service-card">
+                <p style="font-style: italic; margin-bottom: 1.5rem;">"I was nervous about getting a colonoscopy, but the staff made me feel comfortable every step of the way. The procedure was painless, and they found and removed polyps that could have become cancerous. I'm so grateful for their expertise and care."</p>
+                <p style="font-weight: 600; color: #006699;">- David R., Brooklyn</p>
+            </div>
+            <div class="service-card">
+                <p style="font-style: italic; margin-bottom: 1.5rem;">"Best gastroenterologist in NYC! My hemorrhoid treatment was quick and effective. The doctor explained everything clearly and the results exceeded my expectations. The office is modern and the location is perfect. Highly recommend!"</p>
+                <p style="font-weight: 600; color: #006699;">- Maria L., Queens</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="animate-on-scroll">
+        <h2 class="section-title">Digestive Health Education</h2>
+        <p class="section-subtitle">Expert Insights on IBS and Gastrointestinal Wellness</p>
+        <div class="blog-grid">
+            <article class="blog-article">
+                <h3>Understanding Irritable Bowel Syndrome: Symptoms, Causes, and Treatment</h3>
+                <p>Irritable bowel syndrome affects millions of Americans, causing chronic abdominal discomfort and disrupting daily life. As <a href="https://www.google.com/maps?cid=3056477963019019889" target="_blank"><strong>IBS specialists</strong></a>, we help patients understand this complex condition and find effective relief through comprehensive treatment approaches.</p>
+                <p>Common IBS symptoms include cramping and abdominal pain that improves after bowel movements, bloating and gas that worsens throughout the day, diarrhea, constipation, or alternating between both, mucus in stool, and urgent need to have bowel movements. These symptoms vary in intensity and can be triggered by certain foods, stress, hormonal changes, or other factors unique to each patient.</p>
+                <p>While the exact cause of IBS isn't fully understood, research suggests it involves abnormal gut motility, heightened sensitivity to pain in the digestive tract, gut-brain connection disruptions, changes in gut bacteria, and inflammation in the intestines. Our specialists conduct thorough evaluations to rule out other conditions and identify your specific triggers.</p>
+                <p>Treatment for IBS is personalized and may include dietary modifications like the low-FODMAP diet to identify trigger foods, medications to manage diarrhea, constipation, or pain, probiotics to improve gut health, stress management through cognitive behavioral therapy or relaxation techniques, and regular exercise to improve digestive function. Our team works with you to develop a comprehensive plan that addresses all aspects of your condition and helps you regain control of your digestive health.</p>
+            </article>
+            <article class="blog-article">
+                <h3>When Should You Get a Colonoscopy? Screening Guidelines and What to Expect</h3>
+                <p>Colonoscopy is one of the most effective tools for preventing colon cancer, yet many people delay this potentially life-saving procedure due to anxiety or misconceptions. As experienced <a href="https://www.manhattangastroenterology.com/conditions/irritable-bowel-syndrome/" target="_blank"><strong>colonoscopy doctors in NYC</strong></a>, we want you to understand why screening is important and what to expect during the procedure.</p>
+                <p>Current guidelines recommend that adults at average risk begin regular colonoscopy screening at age 45. However, you should start earlier if you have a family history of colon cancer or polyps, personal history of inflammatory bowel disease, genetic syndromes that increase cancer risk, or symptoms like rectal bleeding, unexplained weight loss, or persistent changes in bowel habits.</p>
+                <p>During a colonoscopy, your gastroenterologist uses a thin, flexible tube with a camera to examine your entire colon. The procedure allows us to detect and remove polyps before they become cancerous, diagnose the cause of symptoms like bleeding or pain, screen for colon cancer and precancerous changes, and evaluate inflammatory bowel disease. Most patients receive sedation and experience no discomfort during the procedure.</p>
+                <p>Preparation is the most challenging part of colonoscopy, involving a clear liquid diet the day before and taking a bowel preparation solution to cleanse your colon. While not pleasant, proper preparation is essential for accurate examination. The procedure itself typically takes 30-60 minutes, and most patients can return to normal activities the next day. Don't let fear prevent you from getting this important screening—colonoscopy saves lives by detecting problems early when they're most treatable.</p>
+            </article>
+            <article class="blog-article">
+                <h3>Hemorrhoid Treatment Options: From Conservative Care to Procedures</h3>
+                <p>Hemorrhoids are swollen veins in the lower rectum and anus that affect nearly half of adults by age 50. While they're common, hemorrhoids can cause significant discomfort, pain, and embarrassment. Our <strong>hemorrhoid treatment specialists</strong> offer comprehensive solutions ranging from lifestyle modifications to advanced minimally invasive procedures.</p>
+                <p>Hemorrhoids develop due to increased pressure in the rectal veins from straining during bowel movements, chronic constipation or diarrhea, pregnancy and childbirth, prolonged sitting, especially on the toilet, obesity, and aging. Internal hemorrhoids form inside the rectum and may cause painless bleeding, while external hemorrhoids develop under the skin around the anus and can be painful, especially if a blood clot forms.</p>
+                <p>Conservative treatment often provides relief for mild to moderate hemorrhoids. We recommend increasing fiber intake to 25-30 grams daily, drinking plenty of water, using over-the-counter hemorrhoid creams or suppositories, taking warm sitz baths several times daily, avoiding prolonged sitting and straining, and exercising regularly to prevent constipation. These measures resolve symptoms in many cases without the need for procedures.</p>
+                <p>When conservative treatment isn't sufficient, we offer several effective office-based procedures including rubber band ligation to cut off blood supply to internal hemorrhoids, infrared coagulation using heat to shrink hemorrhoid tissue, sclerotherapy injections to shrink hemorrhoids, and for severe cases, surgical hemorrhoidectomy. Most procedures are performed in our office with minimal discomfort and quick recovery. Don't suffer in silence—effective hemorrhoid treatment can dramatically improve your quality of life and comfort.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="animate-on-scroll">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Your Gastroenterology Questions Answered</p>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">What are the symptoms of IBS?</div>
+                <div class="faq-answer">
+                    <p>Common <strong>IBS symptoms</strong> include abdominal pain or cramping, bloating and gas, diarrhea, constipation, or alternating between both, mucus in stool, and urgent bowel movements. Symptoms often improve after a bowel movement and may be triggered by certain foods, stress, or hormonal changes. If you're experiencing persistent digestive symptoms, our IBS specialists can provide accurate diagnosis and effective treatment. Call <strong><a href="tel:212-389-9915" style="color: #006699;">212-389-9915</a></strong> to schedule a consultation.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How do I prepare for a colonoscopy?</div>
+                <div class="faq-answer">
+                    <p>Colonoscopy preparation involves following a clear liquid diet the day before your procedure and taking a prescribed bowel preparation solution to cleanse your colon. You'll need to avoid solid foods, red or purple liquids, and certain medications as directed. Our team provides detailed instructions specific to your needs. Proper preparation is essential for accurate examination. You'll also need to arrange for someone to drive you home after the procedure due to sedation. We make the process as comfortable as possible while ensuring thorough preparation for accurate results.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What causes rectal bleeding?</div>
+                <div class="faq-answer">
+                    <p>Rectal bleeding can result from various conditions including hemorrhoids, anal fissures, polyps, inflammatory bowel disease, diverticulosis, or in rare cases, colorectal cancer. While hemorrhoids are the most common cause, any rectal bleeding requires medical evaluation to determine the underlying cause. Our gastroenterologists perform thorough examination including digital rectal exam, anoscopy, or colonoscopy as needed to diagnose the source of bleeding and provide appropriate treatment. Don't ignore rectal bleeding—early diagnosis ensures proper treatment and peace of mind.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you accept insurance?</div>
+                <div class="faq-answer">
+                    <p>Yes, we work with most major insurance plans including Medicare and Medicaid. Our billing staff will verify your coverage before your appointment and help you understand your benefits and any out-of-pocket costs. We also offer flexible payment options for patients without insurance or for services not fully covered. Call our office at <strong><a href="tel:212-389-9915" style="color: #006699;">212-389-9915</a></strong> to verify your specific insurance plan and discuss payment options that work for your situation.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What are your office hours and location?</div>
+                <div class="faq-answer">
+                    <p>We're conveniently located at <strong>56 W 45th St Suite 803, New York, NY 10036</strong> in Midtown Manhattan, near Grand Central Terminal and Times Square. Our office hours are <strong>Monday through Friday from 7:30 AM to 7:00 PM</strong>. We're closed on Saturday and Sunday. Our location is easily accessible by subway, bus, and car. For directions or to schedule your appointment, call us at <strong><a href="tel:212-389-9915" style="color: #006699;">212-389-9915</a></strong> or visit our website at <strong><a href="https://www.manhattangastroenterology.com/conditions/irritable-bowel-syndrome/" style="color: #006699;">manhattangastroenterology.com</a></strong>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="animate-on-scroll">
+        <h2 class="section-title">Visit Our Manhattan Office</h2>
+        <p class="section-subtitle">Conveniently located in Midtown Manhattan near Grand Central Terminal and Times Square</p>
+        <div class="location-content">
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.265454425191!2d-73.9818267!3d40.7561859!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a6e063fc03%3A0x2a6aca83718ee671!2sIrritable%20Bowel%20Syndrome%20Specialists!5e0!3m2!1sen!2sus!4v1765557915449!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p><strong>Irritable Bowel Syndrome Specialists</strong></p>
+                <p>56 W 45th St Suite 803</p>
+                <p>New York, NY 10036</p>
+                <p><a href="tel:212-389-9915">212-389-9915</a></p>
+                <p><a href="https://www.manhattangastroenterology.com/conditions/irritable-bowel-syndrome/" target="_blank">manhattangastroenterology.com</a></p>
+            </div>
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <a href="#services">IBS Treatment</a>
+                <a href="#services">Colonoscopy</a>
+                <a href="#services">Hemorrhoid Treatment</a>
+                <a href="#services">Rectal Bleeding Care</a>
+                <a href="#services">Digestive Disorder Management</a>
+                <a href="#services">Preventive Gastroenterology</a>
+            </div>
+            <div class="footer-section">
+                <h3>Office Hours</h3>
+                <p>Monday - Friday: 7:30 AM - 7:00 PM</p>
+                <p>Saturday - Sunday: Closed</p>
+               
+               
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Irritable Bowel Syndrome Specialists - Manhattan Gastroenterology. All Rights Reserved. | Best Gastroenterologist in NYC</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isActive = answer.classList.contains('active');
+                
+                // Close all other FAQs
+                document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('active'));
+                document.querySelectorAll('.faq-question').forEach(q => q.classList.remove('active'));
+                
+                // Toggle current FAQ
+                if (!isActive) {
+                    answer.classList.add('active');
+                    question.classList.add('active');
+                }
+            });
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll Animation Observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Service Cards Stagger Animation
+        const serviceCards = document.querySelectorAll('.service-card');
+        serviceCards.forEach((card, index) => {
+            card.style.animationDelay = `${index * 0.1}s`;
+        });
+    </script>
+</body>
+</html>
